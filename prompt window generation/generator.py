@@ -49,8 +49,8 @@ def parse_design_elements(text):
 # ✅ Manual handle coordinates for 9 specific combinations
 manual_handle_coords = {
     ("3-panel wooden", "handle-1"): [(190, 180), (340, 180)],
-    ("3-panel wooden", "handle-2"): [(230, 180), (430, 180)],
-    ("3-panel wooden", "handle-3"): [(240, 180), (440, 180)],
+    ("3-panel wooden", "handle-2"): [(190, 180), (340, 180)],
+    ("3-panel wooden", "handle-3"): [(190, 180), (340, 180)],
 
     ("3-panel pvc", "handle-1"): [(200, 180), (340, 180)],
     ("3-panel pvc", "handle-2"): [(200, 180), (335, 180)],
